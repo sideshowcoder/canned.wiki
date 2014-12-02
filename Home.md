@@ -1,1 +1,1 @@
-Welcome to the canned wiki!
+For more on the idea behind `canned` checkout [this blog post](http://sideshowcoder.com/post/47867639501/splitting-server-implementation-from-api-design-via)
